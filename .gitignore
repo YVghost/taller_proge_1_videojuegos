@@ -1,0 +1,91 @@
+# =========================================
+# Unity .gitignore — Solo archivos necesarios
+# =========================================
+
+# --- Carpetas que NO deben subirse ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+.Gradle/
+sysinfo.txt
+
+# --- Archivos de VS / Rider ---
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# --- Archivos de Unity generados automáticamente ---
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Archivos del sistema operativo ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+desktop.ini
+
+# --- Archivos de compilación ---
+*.apk
+*.aab
+*.unitypackage
+*.exe
+*.app
+*.ipa
+
+# --- Otros ---
+/Logs/
+*.swp
+*.tmp
+*.bak
+*.orig
+*.old
+
+# =========================================
+# Archivos y carpetas que SÍ se suben
+# =========================================
+# Unity source files
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/Assets/**/*.meta
+!/ProjectSettings/**/*.meta
+!/Packages/**/*.meta
+!/Assets/**/*.cs
+!/Assets/**/*.prefab
+!/Assets/**/*.unity
+!/Assets/**/*.mat
+!/Assets/**/*.anim
+!/Assets/**/*.controller
+!/Assets/**/*.png
+!/Assets/**/*.jpg
+!/Assets/**/*.psd
+!/Assets/**/*.wav
+!/Assets/**/*.mp3
+!/Assets/**/*.ogg
+!/Assets/**/*.shader
+!/Assets/**/*.fbx
+!/Assets/**/*.ttf
+!/Assets/**/*.otf
